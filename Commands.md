@@ -2,8 +2,8 @@
 
 ## ```/trigger advancements```
 Displays numerous info about completed Advancements.  
-- How many have been completed total  
-- How many have been completed per tab  
+- Total completed Advancements  
+- Total Advancements completed per tab  
 - How many are left to complete to get all Advancements  
 
 ## ```/trigger advancements.config```  
