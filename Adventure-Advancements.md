@@ -154,7 +154,7 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Color:** Gray\
 **Parent:** Hi Neighbor!
 
-# Not sure yet
+# Unintentional Game Design
 **Description:** Kill The Warden\
 **Experience Given:** 50\
 **Frame:** Challenge\
