@@ -4,7 +4,6 @@ All "Color" keys refer to what color it is when used with Colored Advancements.
 
 # The Anvil Has Landed
 **Description:** Obtain an Anvil
-
 **Experience Given:** N/A
 **Frame:** Task
 **Hidden:** False
