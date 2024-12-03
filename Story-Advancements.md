@@ -1,6 +1,6 @@
 ![image (3)](https://github.com/user-attachments/assets/ef20d838-b41a-4e50-9426-7b8fbe084f62)
 
-All "Color" keys refer to what color it is when used with Colored Advancements.
+All "Color" keys refer to what color it is when used with [Colored Advancements](https://modrinth.com/resourcepack/colored_advancements).
 
 # The Anvil Has Landed
 **Description:** Obtain an Anvil
