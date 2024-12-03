@@ -1,13 +1,13 @@
 ![image (2)](https://github.com/user-attachments/assets/3a0cbc52-7e6d-4c70-b8af-1a1bdbf2d03d)
 
-## ```/trigger advancements```\
+## ```/trigger advancements```
 Displays numerous info about you’re completed Advancements.
 - How many you have completed total
 - How many you have completed per tab
 - How many you have left to complete to get all Advancements
 
 
-## ```/trigger advancements.config```\
+## ```/trigger advancements.config```
 Has two pages, Personal and Global.
 
 ### PERSONAL:
