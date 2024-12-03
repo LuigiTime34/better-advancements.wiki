@@ -8,7 +8,7 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Frame:** Challenge\
 **Hidden:** True\
 **Color:** Dark Gray\
-**Parent:** N/A
+**Parent:** Serious Dedication
 
 # Dye Hard
 **Description:** Collect all 16 variants of every colored item and block\
