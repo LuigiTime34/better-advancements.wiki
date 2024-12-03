@@ -3,12 +3,13 @@
 All "Color" keys refer to what color it is when used with Colored Advancements.
 
 # The Anvil Has Landed
-**Description:** Obtain an Anvil\n
-**Experience Given:** N/A\n
-**Frame:** Task\n
-**Hidden:** False\n
-**Color:** Dark Gray\n
-**Parent:** Enchanter\n
+**Description:** Obtain an Anvil
+
+**Experience Given:** N/A
+**Frame:** Task
+**Hidden:** False
+**Color:** Dark Gray
+**Parent:** Enchanter
 
 # A Stich In Time
 **Description:** Obtain a Mending book
