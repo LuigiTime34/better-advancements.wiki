@@ -58,14 +58,6 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Color:** Blue\
 **Parent:** Hi Neighbor!
 
-# Creeper Aw Man
-**Description:** Die to a creeper\
-**Experience Given:** N/A\
-**Frame:** Task\
-**Hidden:** True\
-**Color:** Dark Green\
-**Parent:** Womp Womp
-
 # World Tour
 **Description:** Explore every structure\
 **Experience Given:** 500\
@@ -304,14 +296,6 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Frame:** Challenge\
 **Hidden:** False\
 **Color:** Yellow\
-**Parent:** Adventure
-
-# Womp Womp
-**Description:** Oof\
-**Experience Given:** N/A\
-**Frame:** Task\
-**Hidden:** True\
-**Color:** Red\
 **Parent:** Adventure
 
 # X Marks the Spot
