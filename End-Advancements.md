@@ -41,12 +41,3 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Hidden:** False\
 **Color:** Light Purple\
 **Parent:** The City at the End of the Game
-
-# The Actual End
-**Description:** It's not called 'The End' for nothing...\
-**Experience Given:** N/A\
-**Frame:** Task\
-**Hidden:** True\
-**Color:** Red\
-**Parent:** The End
-
