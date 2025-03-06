@@ -58,6 +58,14 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Color:** Blue\
 **Parent:** Hi Neighbor!
 
+# Creeper Aw Man
+**Description:** Die to a creeper\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** True\
+**Color:** Dark Green\
+**Parent:** Womp Womp
+
 # World Tour
 **Description:** Explore every structure\
 **Experience Given:** 500\
@@ -298,6 +306,14 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Color:** Yellow\
 **Parent:** Adventure
 
+# Womp Womp
+**Description:** Oof\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** True\
+**Color:** Red\
+**Parent:** Adventure
+
 # X Marks the Spot
 **Description:** Find buried treasure\
 **Experience Given:** N/A\
@@ -313,4 +329,36 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Hidden:** True\
 **Color:** Red\
 **Parent:** Monster Hunter
+
+# They are Watching...
+**Description:** Enter the Pale Garden\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** False\
+**Color:** Gray\
+**Parent:** §lAdventure
+
+# Sapped Out
+**Description:** Collect some resin clumps\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** False\
+**Color:** Gold\
+**Parent:** They are Watching...
+
+# Heartbroken
+**Description:** Destroy a creaking heart\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** False\
+**Color:** Dark Gray\
+**Parent:** Sapped Out
+
+# Trim it to Win it
+**Description:** Duplicate a Armor Trim\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** False\
+**Color:** Gold\
+**Parent:** Crafting a New Look
 
