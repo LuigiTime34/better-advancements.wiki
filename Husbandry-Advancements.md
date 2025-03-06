@@ -98,3 +98,26 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Color:** Gold\
 **Parent:** Husbandry
 
+# Two Shades of Gray
+**Description:** Breed a light and dark gray sheep\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** False\
+**Color:** Gray\
+**Parent:** N/A
+
+# Honey, I'm Home!
+**Description:** Place down a bee's new home\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** False\
+**Color:** Gold\
+**Parent:** Bee Our Guest
+
+# Horsin' Around
+**Description:** Travel 1,000 blocks on a horse\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** False\
+**Color:** Gold\
+**Parent:** Best Friends Forever
