@@ -41,3 +41,19 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Hidden:** False\
 **Color:** Light Purple\
 **Parent:** The City at the End of the Game
+
+# Interstellar Travel
+**Description:** Travel directly to the Nether from the End\
+**Experience Given:** 50\
+**Frame:** Challenge\
+**Hidden:** False\
+**Color:** Light Purple\
+**Parent:** Free the End
+
+# Raise the Steaks
+**Description:** Eat a steak while levitating\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** True\
+**Color:** Gold\
+**Parent:** The City at the End of the Game
