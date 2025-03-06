@@ -34,3 +34,10 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Color:** Red\
 **Parent:** Nether
 
+# A Mold for Me and You
+**Description:** Duplicate a Netherite Smithing Template\
+**Experience Given:** N/A\
+**Frame:** Task\
+**Hidden:** False\
+**Color:** Red\
+**Parent:** War Pigs
