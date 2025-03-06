@@ -104,7 +104,7 @@ All "Color" keys refer to what color it is when used with [Colored Advancements]
 **Frame:** Task\
 **Hidden:** False\
 **Color:** Gray\
-**Parent:** N/A
+**Parent:** Husbandry
 
 # Honey, I'm Home!
 **Description:** Place down a bee's new home\
